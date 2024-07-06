@@ -6,7 +6,7 @@
 
 <br/>
 
-목차
+**목차**
 1. [프로젝트 소개](#01-프로젝트-소개)
 2. [구현 기능](#02-구현-기능)
 3. [문서](#03-문서)
@@ -14,7 +14,7 @@
 
 <br/><br/><br/>
 
-## 01. 프로젝트 소개
+## 01. 프로젝트 소개 📝
 > ㅇㅇㅇㅇ
 
 
@@ -23,23 +23,26 @@
 
 ### 팀원
 
+| 박윤선👩‍🚀 | 고명한👾 | 권보령🤸‍♀️ | 형시영 |
+|----------|----------|----------|----------|
+| INFJ   | ENTP   | ISTJ   | ENTP   |
+| [블로그]()   | [블로그](https://velog.io/@rhaudgks12/posts)   | [블로그](https://tensdiary.tistory.com/)   | [블로그]()   |
+| [Github](https://github.com/YSP97)   | [Github](https://github.com/Gomyeunghan)   | [Github](https://github.com/kwonboryong)   | [Github](https://github.com/hyoungsiyoung)   |
+
+<br/><br/>
+
+## 02. 구현 기능 ⚙
+
+
+
 
 
 <br/><br/>
 
-## 02. 구현 기능
-
-
-
-
-
-<br/><br/>
-
-## 03. 문서 
-- [페이지(pages) 및 컴포넌트(components)](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80(pages)-%EB%B0%8F-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8(components))
+## 03. 문서 🗂
+- [페이지 및 컴포넌트 분석](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80(pages)-%EB%B0%8F-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8(components))
 - [제품 백로그(요구 사항 분석서)](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%EC%A0%9C%ED%92%88-%EB%B0%B1%EB%A1%9C%EA%B7%B8(%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D%EC%84%9C))
 - [업무 분담](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9A%B0%EC%84%A0-%EC%88%9C%EC%9C%84---%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B6%84%EB%8B%B4(HTML,-CSS))
-
 
 
 <br/><br/>
