@@ -1,14 +1,16 @@
 # Vanilla Javascript Project
-Welcome to the 5jorago-vanilla-project wiki!
+
+### 👩‍🚀Welcome to the 5jorago-vanilla-project wiki!🧑‍🚀
 
 <br/>
 
 목차
-1. 프로젝트 소개
-2. 구현 기능
+1. [프로젝트 소개](#프로젝트-소개)
+2. [구현 기능](#구현-기능)
+3. [문서](#문서)
 
 
-<br/><br/>
+<br/><br/><br/>
 
 ## 01. 프로젝트 소개
 > ㅇㅇㅇㅇ
@@ -21,7 +23,7 @@ Welcome to the 5jorago-vanilla-project wiki!
 
 
 
-<br/>
+<br/><br/>
 
 ## 02. 구현 기능
 
@@ -31,8 +33,8 @@ Welcome to the 5jorago-vanilla-project wiki!
 
 <br/><br/>
 
-## 문서 
-* pages / components
+## 03. 문서 
+- [페이지(pages) 및 컴포넌트(components)](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project.wiki.git)
 * 제품 백로그(요구 사항 분석서)
 * 페이지 우선 순위 및 분담
 
