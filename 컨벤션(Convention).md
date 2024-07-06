@@ -90,6 +90,11 @@ footer(생략 가능) -> 꼬리말
 
 ### BEM 방법론 적용
 [https://tensdiary.tistory.com/entry/BEM-Block-Element-Modifier-방법론-HTML-명명-규칙](https://tensdiary.tistory.com/entry/BEM-Block-Element-Modifier-%EB%B0%A9%EB%B2%95%EB%A1%A0-HTML-%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
+
+<br/>
+
+### 단위
+`rem` 단위 사용
 </details>
 
 
