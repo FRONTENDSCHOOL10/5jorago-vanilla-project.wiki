@@ -36,8 +36,8 @@
 <br/><br/>
 
 ## 03. 문서 
-- [페이지(pages) 및 컴포넌트(components)](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project.wiki.git)
-- [제품 백로그(요구 사항 분석서)](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project.wiki.git)
+- [페이지(pages) 및 컴포넌트(components)](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80(pages)-%EB%B0%8F-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8(components))
+- [제품 백로그(요구 사항 분석서)](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%EC%A0%9C%ED%92%88-%EB%B0%B1%EB%A1%9C%EA%B7%B8(%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D%EC%84%9C))
 - [페이지(pages) 우선 순위 및 분담]()
 
 
