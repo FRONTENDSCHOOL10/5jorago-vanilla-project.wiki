@@ -1,6 +1,12 @@
 <br/>
 
-## 컨벤션(Convention)
+# 🙋‍♀️ 컨벤션(Convention)
+<br/>
+
+## ✊ 규칙
+<details>
+  <summary>규칙</summary>
+<br/>
 
 - **모듈 scss 파일은 파일명 앞에 _붙이기❗**
 - **이벤트 핸들러(addEventListner)를 HTML에서 직접 사용하지 않기❌**
@@ -9,12 +15,16 @@
 (바로 파일에 넣기❌)
 - HTML의 attribute 속성 부여 시 쌍따옴표(””) 사용하기
 
+</details>
+
 <br/>
 
+## 💻 Git
 <details>
   <summary>Git</summary>
+<br/>
 
-## Git Commit
+**Git Commit**
 **커밋 메세지 + 이슈번호**
 - 🎉 init: 초기 설정
 - 🎨 feat: 기능 추가, 변경
@@ -42,34 +52,37 @@ footer(생략 가능) -> 꼬리말
 
 <br/>
 
-## Git Branch 이름
-
+**Git Branch 이름**
 `feature/기능`
 <br/>
 - ex ) 로그인 페이지를 만드는 브랜치 : feature/login
 </details>
 
-<br/>
+<br/><br/>
 
+## 📑 파일
 <details>
   <summary>파일 명</summary>
+<br/>
 
-### 파일 명은 해당 페이지/컴포넌트 명(.확장자)으로 지정한다.
+**파일 명은 해당 페이지/컴포넌트 명(.확장자)으로 지정한다.**
 - input 컴포넌트 제작 시 input.html, input.css
 (ex. 컴포넌트 폴더 → input 폴더 → input.html, input.css)
 </details>
 
-<br/>
+<br/><br/>
 
+## 😸 변수
 <details>
   <summary>변수</summary>
+<br/>
 
-### 변수
+**변수**
 - 카멜 케이스(camelCase)
 
 <br/>
 
-### **접미사 사용**
+**접미사 사용**
 - 변수의 역할을 명확히 하기 위해 프리픽스나 접미사를 사용한다.
     - `is`로 시작하는 변수는 불리언 값: `isActive`, `isComplete`.
     - `num`으로 시작하는 변수는 숫자 값: `numItems`, `numUsers`.
@@ -79,29 +92,30 @@ footer(생략 가능) -> 꼬리말
 
 <br/>
 
-### **상수와 생성자는 대문자**
+**상수와 생성자는 대문자**
 - 상수와 생성자는 대문자를 사용한다.
 </details>
 
-<br/>
+<br/><br/>
 
+## 💙 CSS
 <details>
   <summary>CSS</summary>
+<br/>
 
-### BEM 방법론 적용
+**BEM 방법론 적용**
 [https://tensdiary.tistory.com/entry/BEM-Block-Element-Modifier-방법론-HTML-명명-규칙](https://tensdiary.tistory.com/entry/BEM-Block-Element-Modifier-%EB%B0%A9%EB%B2%95%EB%A1%A0-HTML-%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
 
 <br/>
 
-### 단위
+**단위**
 `rem` 단위 사용
 
 <br/>
 
-### 폰트 적용
+**폰트**
 `CDN` 방식으로 적용
 </details>
 
 
-
-<br/><br/>
+<br/><br/><br/>
