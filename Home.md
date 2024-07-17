@@ -26,7 +26,7 @@
 | 박윤선🧸 | 고명한🙈 | 권보령🥊 | 형시영👩‍💻 |
 |----------|----------|----------|----------|
 | INFJ   | ENTP   | ISTJ   | ENTP   |
-| [블로그]()   | [블로그](https://velog.io/@rhaudgks12/posts)   | [블로그](https://tensdiary.tistory.com/)   | [블로그]()   |
+| [블로그](https://opaque-parade-b25.notion.site/c7e2c7c4929442b986ef2e1e3d668b8e)   | [블로그](https://velog.io/@rhaudgks12/posts)   | [블로그](https://tensdiary.tistory.com/)   | [블로그]()   |
 | [Github](https://github.com/YSP97)   | [Github](https://github.com/Gomyeunghan)   | [Github](https://github.com/kwonboryong)   | [Github](https://github.com/hyoungsiyoung)   |
 
 <br/><br/>
