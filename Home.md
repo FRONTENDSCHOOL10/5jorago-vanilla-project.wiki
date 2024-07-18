@@ -8,7 +8,7 @@
 
 <img src="https://github.com/user-attachments/assets/1835edd2-f078-478e-bc79-519db68125f8" alt="nasa_bruce_mccandless_spacewalk" width="300" height="300">
 
-<br/><br/>
+<br/>
 
 ### 👩‍🚀 Members 🧑‍🚀
 
@@ -18,7 +18,7 @@
 | [블로그](https://opaque-parade-b25.notion.site/c7e2c7c4929442b986ef2e1e3d668b8e)   | [블로그](https://velog.io/@rhaudgks12/posts)   | [블로그](https://tensdiary.tistory.com/)   | [SNS](https://www.instagram.com/hssio_?igsh=MWlxdXVpNmwxeGtmNA%3D%3D&utm_source=qr)   |
 | [Github](https://github.com/YSP97)   | [Github](https://github.com/Gomyeunghan)   | [Github](https://github.com/kwonboryong)   | [Github](https://github.com/hyoungsiyoung)   |
 
-<br/><br/>
+<br/>
 
 ---
 
@@ -35,6 +35,9 @@
 ## 01. 프로젝트 소개 📝
 
 ### 티빙 사이트 클론코딩 프로젝트
+<br/>
+
+??여기 gif 넣기??
 
 <br/>
 
