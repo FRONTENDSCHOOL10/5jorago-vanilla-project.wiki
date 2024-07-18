@@ -36,7 +36,6 @@
 
 <br/>
 
-
 **소개**
 - 티빙(TIVING) 사이트의 주요 기능과 UI를 바닐라 자바스크립트를 사용하여 클론 코딩한 프로젝트입니다. <br/>
 해당 프로젝트는 팀원들이 협력하여 완성하였으며, 티빙(TIVING) 사이트의 핵심 기능을 구현하고자 했습니다.<br/>
@@ -54,15 +53,14 @@
 | **개발 도구**    | vscode, prettier, eslint  |
 | **배포**         |  Netlify  |
 
-
 <br/><br/>
-<br/><br/>
+<br/>
 
 ## 02. 구현 기능 ⚙
 - [기능 구현](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
 <br/><br/>
-<br/><br/>
+<br/>
 
 ## 03. 문서 🗂
 - [업무 분담](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
