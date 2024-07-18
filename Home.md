@@ -18,19 +18,18 @@
 | [블로그](https://opaque-parade-b25.notion.site/c7e2c7c4929442b986ef2e1e3d668b8e)   | [블로그](https://velog.io/@rhaudgks12/posts)   | [블로그](https://tensdiary.tistory.com/)   | [SNS](https://www.instagram.com/hssio_?igsh=MWlxdXVpNmwxeGtmNA%3D%3D&utm_source=qr)   |
 | [Github](https://github.com/YSP97)   | [Github](https://github.com/Gomyeunghan)   | [Github](https://github.com/kwonboryong)   | [Github](https://github.com/hyoungsiyoung)   |
 
-<br/>
+<br/><br/>
 
----
-
-<br/>
-
-## 목차
+### 목차
 1. [프로젝트 소개](#01-프로젝트-소개)
 2. [구현 기능](#02-구현-기능)
 3. [문서](#03-문서)
 
+<br/><br/>
 
-<br/><br/><br/>
+---
+
+<br/>
 
 ## 01. 프로젝트 소개 📝
 
@@ -40,7 +39,7 @@
 ??여기 gif 넣기??
 
 티빙(TIVING) 사이트의 주요 기능과 UI를 바닐라 자바스크립트를 사용하여 클론 코딩한 프로젝트입니다. <br/>
-해당 프로젝트는 팀원들이 협력하여 완성하였으며, 티빙(TIVING) 사이트의 핵심 기능을 구현하고자 했습니다.
+해당 프로젝트는 팀원들이 협력하여 완성하였으며, 티빙(TIVING) 사이트의 핵심 기능을 구현하고자 했습니다.<br/>
 쉽고 대중적이면서 다양한 기능들이 있는 OTT 사이트를 제작해보면서 컴포넌트 제작, 웹 컴포넌트 사용, 다양한 라이브러리 등을 사용해보고자 티빙(TIVING)을 선정하였습니다.
 
 <br/>
