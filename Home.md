@@ -57,7 +57,14 @@
 <br/>
 
 ## 02. 구현 기능 ⚙
+
+<br/>
+
 - [기능 구현](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
+
+<br/>
+
+![검색 페이지](https://github.com/user-attachments/assets/d92245fd-986d-4b2a-8b83-1e18bf659651)
 
 <br/><br/>
 <br/>
