@@ -29,33 +29,24 @@
 <br/><br/><br/>
 
 ## 01. 프로젝트 소개 📝
-> 티빙 사이트 클론코딩 프로젝트
 
 ### 티빙 사이트 클론코딩 프로젝트
 
+<br/>
+
 프로젝트 목표
-목표: 티빙 사이트의 주요 기능과 UI를 바닐라 자바스크립트를 사용하여 클론 코딩합니다.
+목표: 티빙 사이트의 주요 기능과 UI를 바닐라 자바스크립트를 사용하여 클론 코딩합니다. <br/>
 기여: 프로젝트는 팀원들이 협력하여 완성하였으며, 티빙 사이트의 핵심 기능을 구현하고자 했습니다.
 
+<br/>
 
-기술 스택
-- HTML, SCSS, JavaScript
-
-사용된 라이브러리 및 도구
-- Pocket base
-- Vite
-- Git, Github
-- GSAP
-- Swiper
-
-개발 도구
-- vscode
-- prettier
-- eslint
-
-배포
-- Netlify
-
+| 기술 스택 | 라이브러리 및 도구 | 개발 도구 | 배포 |
+|----------|----------|----------|----------|
+| HTML | Pocket base | vscode | Netlify |
+| SCSS | Vite | prettier |  |
+| JavaScript | Git, Github | eslint |  |
+|  | GSAP |  |  |
+|  | Swiper |  |  |
 
 <br/><br/><br/>
 
