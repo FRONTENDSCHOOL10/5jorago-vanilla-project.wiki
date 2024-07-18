@@ -26,8 +26,11 @@
 
 ##  💥 Error 01
 ### .gitignore 파일에 node_modules를 넣어놨는데 changes에 뜨는 이유
+<img src="https://github.com/user-attachments/assets/3273f0fa-96cf-4451-88e1-0a95ecb1a58b" alt="Untitled" width="450" height="200">
+
 - **발생 시점 및 증상**
   - git stash를 한 뒤 병합하기 위해 merge가 아닌 rebase를 사용하였을 때 충돌 발생
+
 <br/>
 
 - **원인**
