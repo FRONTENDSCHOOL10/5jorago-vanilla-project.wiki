@@ -32,6 +32,8 @@
 ## 01. 프로젝트 소개 📝
 
 ###  티빙(TIVING) 클론코딩 프로젝트
+![랜딩222](https://github.com/user-attachments/assets/bf55d8e1-1b6d-46f3-95d6-1150b7e8b96c)
+
 <br/>
 
 티빙(TIVING) 사이트의 주요 기능과 UI를 바닐라 자바스크립트를 사용하여 클론 코딩한 프로젝트입니다. <br/>
