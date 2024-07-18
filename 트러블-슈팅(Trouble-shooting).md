@@ -24,7 +24,7 @@
 
 <br/>
 
-##  Error 01
+##  💥 Error 01
 ### .gitignore 파일에 node_modules를 넣어놨는데 changes에 뜨는 이유
 - **발생 시점 및 증상**
   - git stash를 한 뒤 병합하기 위해 merge가 아닌 rebase를 사용하였을 때 충돌 발생
@@ -40,7 +40,7 @@
 <br/><br/>
 <br/><br/>
 
-## Error 02
+## 💥 Error 02
 ### Top level await의 사용으로 인한 오류
 - **발생 시점 및 증상**
   - Pocket base의 데이터 연동을 위해 전역에서 await을 사용했을 때 vite build 시 오류가 발생
@@ -56,7 +56,7 @@
 <br/><br/>
 <br/><br/>
 
-## Error 03
+## 💥 Error 03
 ### 템플릿 내부의 노드를 찾지 못하는 문제
 - **발생 시점 및 증상**
   - 카드 컴포넌트를 동적으로 insert 하는 와중에 템플릿 내부의 노드를 찾지 못하는 문제가 발생
