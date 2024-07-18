@@ -4,7 +4,6 @@
 
 ### 👩‍🚀Welcome to the 5jorago-vanilla-project wiki!🧑‍🚀
 
-
 <img src="https://github.com/user-attachments/assets/1835edd2-f078-478e-bc79-519db68125f8" alt="nasa_bruce_mccandless_spacewalk" width="300" height="300">
 
 <br/>
@@ -20,9 +19,9 @@
 <br/><br/>
 
 ### 목차
-1. [프로젝트 소개](#01-프로젝트-소개📝)
-2. [구현 기능](#02-구현-기능⚙)
-3. [문서](#03-문서🗂)
+1. [프로젝트 소개](#01-프로젝트-소개-)
+2. [구현 기능](#02-구현-기능-)
+3. [문서](#03-문서-)
 
 <br/><br/>
 
