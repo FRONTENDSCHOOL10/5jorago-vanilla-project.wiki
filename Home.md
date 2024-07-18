@@ -55,12 +55,14 @@
 | **배포**         |  Netlify  |
 
 
-<br/><br/><br/>
+<br/><br/>
+<br/><br/>
 
 ## 02. 구현 기능 ⚙
 - [기능 구현](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
-<br/><br/><br/>
+<br/><br/>
+<br/><br/>
 
 ## 03. 문서 🗂
 - [업무 분담](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
@@ -72,4 +74,4 @@
 - [트러블 슈팅(Trouble-shooting)](https://github.com/FRONTENDSCHOOL10/5jorago-vanilla-project/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85(Trouble-shooting))
 
 
-<br/><br/>
+<br/><br/><br/>
