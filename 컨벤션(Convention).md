@@ -66,8 +66,8 @@ footer(생략 가능) -> 꼬리말
 <br/>
 
 **파일 명은 해당 페이지/컴포넌트 명(.확장자)으로 지정한다.**
-- input 컴포넌트 제작 시 input.html, input.css
-(ex. 컴포넌트 폴더 → input 폴더 → input.html, input.css)
+- input 컴포넌트 제작 시 input.css, input.js
+(ex. 컴포넌트 폴더 → input 폴더 → input.js, input.css)
 </details>
 
 <br/><br/>
