@@ -1,13 +1,13 @@
 <br/>
 
-## 1. 트러블 슈팅의 목적
+## 트러블 슈팅의 목적
 
 
 
 
 <br/>
 
-## 2. 트러블 슈팅 목록
+## 트러블 슈팅 목록
 1. [Error 01: .gitignore 파일에 node_modules를 넣어놨는데 changes에 뜨는 이유](#error-01)
 2. [Error 02: Top level await의 사용으로 인한 오류](#error-02)
 3. [Error 03: 템플릿 내부의 노드를 찾지 못하는 문제](#error-03)
@@ -28,7 +28,8 @@
 - **해결 방법**
   - 기존의 node_modules 파일을 삭제, .gitignore 파일을 다시 추가하여 node_modules를 추적하지 못하도록 하여 해결
 
-<br/><br/><br/>
+<br/><br/>
+<br/><br/>
 
 ## Error 02
 ### Top level await의 사용으로 인한 오류
@@ -43,7 +44,8 @@
 - **해결 방법**
   - 코드를 즉시 실행 함수로 수정하고 vite build 시 Top level await을 사용할 수 있도록 하는 패키지를 설치하여 해결
 
-<br/><br/><br/>
+<br/><br/>
+<br/><br/>
 
 ## Error 03
 ### 템플릿 내부의 노드를 찾지 못하는 문제
