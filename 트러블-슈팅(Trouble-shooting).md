@@ -8,12 +8,9 @@
 <br/>
 
 ## 2. 트러블 슈팅 목록
-1. Error 01: .gitignore 파일에 node_modules를 넣어놨는데 changes에 뜨는 이유
-2. Error 02: Top level await의 사용으로 인한 오류
-3. Error 03: 템플릿 내부의 노드를 찾지 못하는 문제
-
-1. [Error 01](#Error 01)
-
+1. [Error 01: .gitignore 파일에 node_modules를 넣어놨는데 changes에 뜨는 이유](#error-01)
+2. [Error 02: Top level await의 사용으로 인한 오류](#error-02)
+3. [Error 03: 템플릿 내부의 노드를 찾지 못하는 문제](#error-03)
 
 
 <br/><br/><br/>
@@ -36,7 +33,7 @@
 ## Error 02
 ### Top level await의 사용으로 인한 오류
 - **발생 시점 및 증상**
-  - ????????????
+  - Pocket base의 데이터 연동을 위해 전역에서 await을 사용했을 때 vite build 시 오류가 발생
 <br/>
 
 - **원인**
